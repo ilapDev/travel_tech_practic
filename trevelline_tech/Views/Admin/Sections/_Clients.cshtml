@@ -1,0 +1,80 @@
+﻿@model List<trevelline_tech.Models.Client>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Клиенты</h2>
+
+        <button class="btn btn-success"
+                onclick="createClient()">
+
+             Добавить
+
+        </button>
+
+    </div>
+
+    <table class="admin-table">
+
+        <thead>
+
+            <tr>
+
+                <th width="100">Логотип</th>
+
+                <th>Название</th>
+
+                <th width="140"></th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+
+                <td width="90">
+
+    <img src="/@item.LogoUrl"
+         style="height:45px;
+                max-width:90px;
+                object-fit:contain;" />
+
+</td>
+
+                <td>
+
+                    @item.Name
+
+                </td>
+
+                <td>
+
+                    <button class="btn btn-warning btn-sm"
+                            onclick="editClient(@item.Id)">
+
+                        Редактировать
+
+                    </button>
+
+                    <button class="btn btn-danger btn-sm"
+                            onclick="deleteClient(@item.Id)">
+
+                        Удалить
+
+                    </button>
+
+                </td>
+
+            </tr>
+        }
+
+        </tbody>
+
+    </table>
+
+</div>

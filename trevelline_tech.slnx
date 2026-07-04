@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TravelLineTech.Tests/TravelLineTech.Tests.csproj" Id="015111ea-7bfe-45ae-a861-7196727e8606" />
+  <Project Path="trevelline_tech/trevelline_tech.csproj" />
+</Solution>

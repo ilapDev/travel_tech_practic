@@ -1,0 +1,42 @@
+﻿
+
+.directions {
+    padding: 120px 0;
+}
+
+.directions-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+}
+
+.direction-card {
+    background: #f8fafc;
+    border-radius: 32px;
+    padding: 32px;
+}
+
+    .direction-card h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+
+    .direction-card p {
+        color: #6b7280;
+        margin-bottom: 25px;
+    }
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-badge {
+    padding: 10px 16px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 20px;
+    font-weight: 600;
+}

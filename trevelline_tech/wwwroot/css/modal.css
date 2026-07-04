@@ -1,0 +1,106 @@
+﻿
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-window {
+    width: 650px;
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    animation: showModal .25s ease;
+    box-shadow: 0 30px 80px rgba(0,0,0,.25);
+}
+
+@keyframes showModal {
+
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+    .modal-header h2 {
+        font-size: 28px;
+    }
+
+#closeModal {
+    border: none;
+    background: none;
+    font-size: 34px;
+    cursor: pointer;
+}
+
+.save-btn {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+    .save-btn:hover {
+        background: #1d4ed8;
+    }
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15,23,42,.55);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 10px;
+        outline: none;
+    }
+

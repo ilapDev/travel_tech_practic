@@ -1,0 +1,33 @@
+﻿@model trevelline_tech.Models.Productstimeline
+
+<form id="timelineForm">
+
+    <input asp-for="Id" hidden />
+
+    <div class="mb-3">
+        <label>Год</label>
+        <input asp-for="Year" class="form-control" type="number" />
+    </div>
+
+    <div class="mb-3">
+        <label>Название</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Тип</label>
+        <input asp-for="Type" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Описание</label>
+        <textarea asp-for="Description"
+                  class="form-control"
+                  rows="5"></textarea>
+    </div>
+
+    <button class="btn btn-primary w-100">
+        Сохранить
+    </button>
+
+</form>

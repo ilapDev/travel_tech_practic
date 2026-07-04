@@ -1,0 +1,36 @@
+﻿
+.vacancies {
+    padding: 120px 0;
+}
+
+.vacancies-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
+
+.vacancy-card {
+    background: #f8fafc;
+    border-radius: 32px;
+    padding: 32px;
+}
+
+    .vacancy-card h3 {
+        font-size: 26px;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+
+    .vacancy-card p {
+        color: #6b7280;
+        margin-bottom: 25px;
+    }
+
+    .vacancy-card a {
+        display: inline-block;
+        padding: 12px 24px;
+        background: #2563eb;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+    }

@@ -1,0 +1,28 @@
+﻿@media(max-width:992px) {
+    .container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .header__nav {
+        display: none;
+    }
+
+    .hero__title {
+        font-size: 48px;
+    }
+
+    .stats__grid,
+    .team-grid,
+    .clients-grid,
+    .benefits-grid,
+    .vacancies-grid,
+    .directions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer__top {
+        flex-direction: column;
+        gap: 30px;
+    }
+}

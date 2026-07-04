@@ -1,0 +1,49 @@
+﻿@model List<trevelline_tech.Models.Herosubtitle>
+
+<div class="section-header">
+
+    <h3>Подзаголовки</h3>
+
+    <button class="btn btn-success"
+            onclick="createHeroSubtitle()">
+
+         Добавить
+
+    </button>
+
+</div>
+
+<table class="table">
+
+@foreach(var item in Model)
+{
+    <tr>
+
+        <td>
+
+            @item.Text
+
+        </td>
+
+        <td width="120">
+
+            <button class="btn btn-warning btn-sm"
+                    onclick="editHeroSubtitle(@item.Id)">
+
+                Редактировать
+
+            </button>
+
+            <button class="btn btn-danger btn-sm"
+                    onclick="deleteHeroSubtitle(@item.Id)">
+
+               Удалить
+
+            </button>
+
+        </td>
+
+    </tr>
+}
+
+</table>

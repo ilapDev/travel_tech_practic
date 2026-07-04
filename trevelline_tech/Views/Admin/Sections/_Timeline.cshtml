@@ -1,0 +1,62 @@
+﻿@model List<trevelline_tech.Models.Productstimeline>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Таймлайн</h2>
+
+        <button class="btn btn-success"
+                onclick="createTimeline()">
+
+             Добавить
+
+        </button>
+
+    </div>
+
+    <table class="table table-hover">
+
+        <thead>
+            <tr>
+                <th>Год</th>
+                <th>Название</th>
+                <th>Тип</th>
+                <th>Описание</th>
+                <th width="120"></th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        @foreach(var item in Model)
+        {
+            <tr>
+
+                <td>@item.Year</td>
+                <td>@item.Name</td>
+                <td>@item.Type</td>
+                <td>@item.Description</td>
+
+                <td>
+
+                    <button class="btn btn-warning btn-sm"
+                            onclick="editTimeline(@item.Id)">
+                        Редактировать
+                    </button>
+
+                    <button class="btn btn-danger btn-sm"
+                            onclick="deleteTimeline(@item.Id)">
+                        Удалить
+                    </button>
+
+                </td>
+
+            </tr>
+        }
+
+        </tbody>
+
+    </table>
+
+</div>

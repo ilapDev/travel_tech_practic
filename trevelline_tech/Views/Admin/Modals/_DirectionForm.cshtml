@@ -1,0 +1,63 @@
+﻿@model trevelline_tech.ViewModels.DirectionViewModel
+
+<form id="directionForm">
+
+    <input asp-for="Direction.Id" hidden />
+
+    <div class="mb-3">
+
+        <label>Название</label>
+
+        <input asp-for="Direction.Title"
+               class="form-control"/>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label>Описание</label>
+
+        <textarea asp-for="Direction.Description"
+                  rows="4"
+                  class="form-control"></textarea>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label>Технологии</label>
+
+        @foreach(var item in Model.Categories)
+        {
+            <div class="form-check">
+
+                <input
+
+                    class="form-check-input"
+
+                    type="checkbox"
+
+                    name="SelectedCategories"
+
+                    value="@item.Id"
+
+                    @(Model.SelectedCategories.Contains(item.Id) ? "checked" : "") />
+
+                <label class="form-check-label">
+
+                    @item.Title
+
+                </label>
+
+            </div>
+        }
+
+    </div>
+
+    <button class="btn btn-primary w-100">
+
+        Сохранить
+
+    </button>
+
+</form>

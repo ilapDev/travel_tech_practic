@@ -1,0 +1,28 @@
+﻿.team-grid,
+.clients-grid,
+.benefits-grid,
+.vacancies-grid,
+.directions-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.team-grid {
+    grid-template-columns: repeat(3,1fr);
+}
+
+.clients-grid {
+    grid-template-columns: repeat(5,1fr);
+}
+
+.benefits-grid {
+    grid-template-columns: repeat(3,1fr);
+}
+
+.vacancies-grid {
+    grid-template-columns: repeat(2,1fr);
+}
+
+.directions-grid {
+    grid-template-columns: repeat(3,1fr);
+}

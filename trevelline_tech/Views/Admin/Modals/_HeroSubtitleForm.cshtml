@@ -1,0 +1,23 @@
+﻿@model trevelline_tech.Models.Herosubtitle
+
+<form id="heroSubtitleForm">
+
+    <input asp-for="Id" hidden />
+
+    <div class="mb-3">
+
+        <label>Текст</label>
+
+        <textarea asp-for="Text"
+                  rows="4"
+                  class="form-control"></textarea>
+
+    </div>
+
+    <button class="btn btn-primary">
+
+        Сохранить
+
+    </button>
+
+</form>

@@ -1,0 +1,56 @@
+﻿@model List<trevelline_tech.Models.Companymedium>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Фотогалерея</h2>
+
+        <button class="btn btn-success"
+                onclick="createGallery()">
+
+             Добавить
+
+        </button>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        @foreach (var item in Model)
+        {
+            <div class="gallery-card">
+
+                <img src="@item.Media"
+                     class="gallery-image" />
+
+                <div class="gallery-info">
+
+                    <h5>@item.Description</h5>
+
+                    <div class="gallery-actions">
+
+                        <button class="btn btn-warning btn-sm"
+                                onclick="editGallery(@item.Id)">
+
+                            Редактировать
+
+                        </button>
+
+                        <button class="btn btn-danger btn-sm"
+                                onclick="deleteGallery(@item.Id)">
+
+                            Удалить
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+</div>

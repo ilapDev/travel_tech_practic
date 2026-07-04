@@ -1,0 +1,183 @@
+﻿.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.team-admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+    gap: 30px;
+}
+
+.team-admin-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.07);
+    text-align: center;
+}
+
+    .team-admin-card img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 20px;
+    }
+
+.team-links {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+    .team-links a {
+        text-decoration: none;
+        color: #2563eb;
+    }
+
+.card-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.edit-btn, .delete-btn {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.edit-btn {
+    background: #dbeafe;
+}
+
+.delete-btn {
+    background: #fee2e2;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+    .section-top h1 {
+        margin: 0;
+        font-size: 34px;
+    }
+
+    .section-top span {
+        color: #6b7280;
+    }
+
+.btn-add {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+    .admin-table th {
+        background: #f8fafc;
+        padding: 18px;
+        text-align: left;
+        font-weight: 600;
+    }
+
+    .admin-table td {
+        padding: 18px;
+        border-top: 1px solid #edf2f7;
+    }
+
+.avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.btn-edit {
+    background: #dbeafe;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.btn-delete {
+    background: #fee2e2;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.delete-modal {
+    text-align: center;
+    padding: 20px;
+}
+
+    .delete-modal p {
+        font-size: 20px;
+        margin-bottom: 35px;
+    }
+
+.delete-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-cancel {
+    background: #e5e7eb;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    cursor: pointer;
+}
+
+.btn-delete-confirm {
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    cursor: pointer;
+}
+
+    .btn-delete-confirm:hover {
+        background: #b91c1c;
+    }

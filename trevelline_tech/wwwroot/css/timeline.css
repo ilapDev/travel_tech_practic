@@ -1,0 +1,45 @@
+﻿
+.timeline {
+    padding: 120px 0;
+}
+
+.timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 40px;
+    background: #f8fafc;
+    border-radius: 32px;
+    padding: 32px;
+}
+
+.timeline-year {
+    min-width: 120px;
+    font-size: 42px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.timeline-content h3 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.timeline-content p {
+    color: #6b7280;
+}
+
+.timeline-type {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+}

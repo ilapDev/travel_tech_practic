@@ -1,0 +1,29 @@
+﻿
+
+.hero-stats {
+    padding-bottom: 100px;
+}
+
+.hero-stats__grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 24px;
+}
+
+.hero-stat-card {
+    background: #f8fafc;
+    border-radius: 32px;
+    padding: 36px;
+}
+
+    .hero-stat-card h2 {
+        font-size: 56px;
+        font-weight: 600;
+        color: rgb(80, 123, 206);
+    }
+
+    .hero-stat-card p {
+        margin-top: 10px;
+        color: rgb(80, 123, 206);
+        font-size: 18px;
+    }

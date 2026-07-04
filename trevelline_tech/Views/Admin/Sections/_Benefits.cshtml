@@ -1,0 +1,56 @@
+﻿@model List<Benefit>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Плюшки</h2>
+
+        <button class="btn btn-success"
+                onclick="createBenefit()">
+             Добавить
+        </button>
+
+    </div>
+
+    <table class="table table-hover">
+
+        <thead>
+            <tr>
+                <th>Заголовок</th>
+                <th>Описание</th>
+                <th width="120"></th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>@item.Title</td>
+                    <td>@item.Description</td>
+
+                    <td>
+
+                        <button class="btn btn-warning btn-sm"
+                                onclick="editBenefit(@item.Id)">
+                            Редактировать
+                        </button>
+
+                        <button class="btn btn-danger btn-sm"
+                                onclick="deleteBenefit(@item.Id)">
+                            Удалить
+                        </button>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

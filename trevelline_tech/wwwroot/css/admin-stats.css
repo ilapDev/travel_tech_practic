@@ -1,0 +1,49 @@
+﻿.stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
+}
+
+    .stat-card span {
+        color: #888;
+        font-size: 14px;
+    }
+
+    .stat-card h2 {
+        font-size: 42px;
+        margin-top: 15px;
+    }
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.dashboard-table {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
+}
+
+    .dashboard-table h3 {
+        margin-bottom: 20px;
+    }
+
+    .dashboard-table table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .dashboard-table th {
+        text-align: left;
+        padding-bottom: 15px;
+        color: #666;
+    }
+
+    .dashboard-table td {
+        padding: 14px 0;
+        border-top: 1px solid #eee;
+    }

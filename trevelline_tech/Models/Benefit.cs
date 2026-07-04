@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace trevelline_tech.Models;
+
+public partial class Benefit
+{
+    public int Id { get; set; }
+
+    public string Title { get; set; } = null!;
+
+    public string Description { get; set; } = null!;
+
+    public string IconUrl { get; set; } = null!;
+}

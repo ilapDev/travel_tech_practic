@@ -1,0 +1,43 @@
+﻿@model Office
+
+<form id="officeForm">
+
+    <input asp-for="Id" hidden />
+
+    <input asp-for="PhotoUrl" hidden id="OfficePhoto" />
+
+    <div class="mb-3">
+
+        <label>Фото</label>
+
+        <img id="officePreview"
+             src="@(string.IsNullOrEmpty(Model.PhotoUrl)
+                            ? "/images/no-image.png"
+                            : Model.PhotoUrl)"
+             class="gallery-preview"
+             style="max-width:200px;border-radius:8px;" />
+
+        <input type="file"
+               id="officeImage"
+               accept="image/*"
+               class="form-control mt-2" />
+
+    </div>
+
+    <div class="mb-3">
+        <label>Город</label>
+        <input asp-for="City" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Описание</label>
+        <textarea asp-for="Description"
+                  class="form-control"
+                  rows="4"></textarea>
+    </div>
+
+    <button class="btn btn-primary w-100">
+        Сохранить
+    </button>
+
+</form>

@@ -1,0 +1,438 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url(/css/common.css);
+@import url(/css/modal.css);
+@import url(/css/admin-stats.css);
+@import url(/css/admin-components.css);
+@import url(/css/login.css);
+@import url(/css/contact.css);
+@import url(/css/admin.css);
+@import url(/css/offices.css);
+@import url(/css/gallery.css);
+@import url(/css/vacancies.css);
+@import url(/css/directions.css);
+@import url(/css/team.css);
+@import url(/css/hero.css);
+@import url(/css/stats.css);
+@import url(/css/clients.css);
+@import url(/css/timeline.css);
+@import url(/css/footer.css);
+@import url(/css/header.css);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-left: 64px;
+    padding-right: 64px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    font-size: 15px;
+}
+
+    .table tr {
+        border-bottom: 1px solid #f5f5f5;
+        transition: background 0.2s;
+    }
+
+        .table tr:last-child {
+            border-bottom: none;
+        }
+
+        .table tr:hover {
+            background-color: #f9fbfd;
+        }
+
+    .table td {
+        padding: 16px 12px;
+        vertical-align: middle;
+        color: #444;
+    }
+
+.hero-column .table td:first-child b {
+    font-size: 28px;
+    font-weight: 800;
+    color: #0056B3; /* Фирменный синий для цифр */
+    display: block;
+    line-height: 1;
+}
+
+.hero-column .table td:nth-child(2) {
+    color: #666;
+    font-weight: 500;
+}
+
+
+.table td:last-child {
+    text-align: right;
+    white-space: nowrap; /* Чтобы кнопки не переносились */
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-warning.btn-sm {
+    background-color: rgba(0, 86, 179, 0.1);
+    color: #0056B3;
+}
+
+    .btn-warning.btn-sm:hover {
+        background-color: #0056B3;
+        color: white;
+    }
+
+/* Стиль кнопки "Удалить" (Красный, но не агрессивный) */
+.btn-danger.btn-sm {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+}
+
+    .btn-danger.btn-sm:hover {
+        background-color: #dc3545;
+        color: white;
+    }
+
+
+
+.team-admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+    gap: 30px;
+}
+
+.team-admin-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.07);
+    text-align: center;
+}
+
+    .team-admin-card img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 20px;
+    }
+
+.team-links {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+    .team-links a {
+        text-decoration: none;
+        color: #2563eb;
+    }
+
+.card-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.edit-btn, .delete-btn {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.edit-btn {
+    background: #dbeafe;
+}
+
+.delete-btn {
+    background: #fee2e2;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+    .section-top h1 {
+        margin: 0;
+        font-size: 34px;
+    }
+
+    .section-top span {
+        color: #6b7280;
+    }
+
+.btn-add {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+    .admin-table th {
+        background: #f8fafc;
+        padding: 18px;
+        text-align: left;
+        font-weight: 600;
+    }
+
+    .admin-table td {
+        padding: 18px;
+        border-top: 1px solid #edf2f7;
+    }
+
+.avatar {
+    width: 200px;
+    height: 240px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* --- ТОЛЬКО КНОПКИ (ТЕКСТОВЫЕ, В СТИЛЕ TL) --- */
+
+/* Центрируем блок с кнопками в последней ячейке */
+.admin-table td:last-child {
+    text-align: center;
+    padding: 0 10px;
+}
+
+.btn-edit,
+.btn-delete {
+    /* Убираем стандартные отступы браузера, задаём свои */
+    padding: 8px 16px;
+    /* Мягкие капсулы (TravelLine стиль) */
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase; /* "Редактировать", "Удалить" капсом */
+
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    /* Полупрозрачный белый фон — универсально для любой темы */
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    margin: 0 4px;
+}
+
+/* Кнопка РЕДАКТИРОВАТЬ (Синяя) */
+.btn-edit {
+    color: #0056B3; /* Синий текст */
+    background-color: rgba(0, 86, 179, 0.08); /* Очень лёгкий синий фон */
+}
+
+    .btn-edit:hover {
+        background-color: #0056B3; /* При наведении — сплошной синий */
+        color: white; /* Текст белый */
+        transform: translateY(-2px); /* Лёгкий подъём */
+        box-shadow: 0 4px 12px rgba(0, 86, 179, 0.3); /* Тень */
+    }
+
+/* Кнопка УДАЛИТЬ (Красная) */
+.btn-delete {
+    color: #dc3545; /* Красный текст */
+    background-color: rgba(220, 53, 69, 0.08); /* Очень лёгкий красный фон */
+}
+
+    .btn-delete:hover {
+        background-color: #dc3545; /* При наведении — сплошной красный */
+        color: white; /* Текст белый */
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+    }
+
+.delete-modal {
+    text-align: center;
+    padding: 20px;
+}
+
+    .delete-modal p {
+        font-size: 20px;
+        margin-bottom: 35px;
+    }
+
+.delete-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-cancel {
+    background: #e5e7eb;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    cursor: pointer;
+}
+
+.btn-delete-confirm {
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    cursor: pointer;
+}
+
+    .btn-delete-confirm:hover {
+        background: #b91c1c;
+    }
+
+/* --- ПЕРЕОПРЕДЕЛЕНИЕ ТАБЛИЦЫ ОФИСОВ (СТИЛЬ TRAVEL LINE) --- */
+
+/* Сама таблица: убираем стандартные рамки Bootstrap, делаем её аккуратной карточкой */
+.table.table-hover {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+    /* Шапка таблицы */
+    .table.table-hover thead tr {
+        background-color: #f8f9fa; /* Очень светлый серый фон */
+    }
+
+    .table.table-hover th {
+        padding: 16px 20px;
+        text-align: left;
+        color: rgba(0, 0, 0, 0.6);
+        font-weight: 600;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border-bottom: 1px solid #e9ecef;
+    }
+
+    /* Тело таблицы */
+    .table.table-hover tbody tr {
+        border-bottom: 1px solid #f5f5f5;
+        transition: background 0.2s ease;
+    }
+
+        .table.table-hover tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        /* Эффект наведения на строку (как в TL: строка подсвечивается целиком) */
+        .table.table-hover tbody tr:hover {
+            background-color: #f9fbfd; /* Мягкий голубой оттенок */
+        }
+
+    .table.table-hover td {
+        padding: 20px 20px; /* Хорошие отступы со всех сторон */
+        vertical-align: middle;
+        color: #333;
+        font-size: 15px;
+    }
+
+    /* --- ИСПРАВЛЕНИЕ АВАТАРКИ (ФОТО) --- */
+  
+    /* --- КРАСИВЫЕ КНОПКИ (Вместо жёлтых и красных Bootstrap) --- */
+
+    /* Центрируем кнопки в ячейке */
+    .table.table-hover td:last-child {
+        text-align: center;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* Стилизуем стандартные классы Bootstrap (btn-warning, btn-danger, btn-sm) под стиль TL */
+    .table.table-hover .btn-sm {
+        padding: 8px 16px; /* Отступы внутри кнопки */
+        font-size: 12px; /* Чуть меньше шрифт */
+        font-weight: 600; /* Жирный текст */
+        text-transform: uppercase; /* Все буквы заглавные */
+        letter-spacing: 0.5px; /* Чуть раздвигаем буквы */
+        border: none; /* Убираем рамку */
+        border-radius: 50px; /* Делаем форму "капсулы" (овальной) */
+        cursor: pointer;
+        transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+        margin: 0 4px; /* Расстояние между кнопками */
+        color: white; /* Белый текст по умолчанию */
+    }
+
+    /* Кнопка "Редактировать" (из btn-warning делаем синей) */
+    .table.table-hover .btn-warning.btn-sm {
+        background-color: rgba(0, 86, 179, 0.1); /* Полупрозрачный синий фон */
+        color: #0056B3; /* Тёмно-синий текст */
+    }
+
+        .table.table-hover .btn-warning.btn-sm:hover {
+            background-color: #0056B3; /* Сплошной синий при наведении */
+            color: white; /* Белый текст */
+            transform: translateY(-2px); /* Лёгкий подъём */
+            box-shadow: 0 4px 12px rgba(0, 86, 179, 0.3); /* Тень */
+        }
+
+    /* Кнопка "Удалить" (из btn-danger делаем красной) */
+    .table.table-hover .btn-danger.btn-sm {
+        background-color: rgba(220, 53, 69, 0.1); /* Полупрозрачный красный фон */
+        color: #dc3545; /* Красный текст */
+    }
+
+        .table.table-hover .btn-danger.btn-sm:hover {
+            background-color: #dc3545; /* Сплошной красный при наведении */
+            color: white; /* Белый текст */
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+        }

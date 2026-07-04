@@ -1,0 +1,36 @@
+﻿
+/* FOOTER */
+
+.footer {
+    background: #111827;
+    color: white;
+    padding: 80px 0;
+}
+
+.footer__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer__title {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.footer__text {
+    margin-top: 16px;
+    color: #d1d5db;
+}
+
+.footer__links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer__bottom {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,.15);
+}

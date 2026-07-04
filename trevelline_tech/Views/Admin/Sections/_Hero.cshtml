@@ -1,0 +1,48 @@
+﻿@model trevelline_tech.Models.Hero
+
+<div class="hero-admin">
+
+    <div class="hero-title-card">
+
+        <h2>Hero</h2>
+
+        <div class="hero-title-row">
+
+            <div>
+
+                <div class="hero-label">
+                    Заголовок
+                </div>
+
+                <h3>@Model.Title</h3>
+
+            </div>
+
+            <button class="btn btn-warning"
+                    onclick="editHero()">
+
+                Изменить
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-columns">
+
+        <div class="hero-column">
+
+            @await Html.PartialAsync("Sections/_HeroSubtitle", Model.Herosubtitles.ToList())
+
+        </div>
+
+        <div class="hero-column">
+
+            @await Html.PartialAsync("Sections/_HeroStats", Model.Herostats.ToList())
+
+        </div>
+
+    </div>
+
+</div>

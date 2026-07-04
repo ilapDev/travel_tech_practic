@@ -1,0 +1,92 @@
+﻿@model List<trevelline_tech.Models.Devdirection>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Направления</h2>
+
+        <button class="btn btn-success"
+                onclick="createDirection()">
+
+            Добавить
+
+        </button>
+
+    </div>
+
+    <table class="table table-hover">
+
+        <thead>
+
+        <tr>
+
+            <th>Название</th>
+
+            <th>Описание</th>
+
+            <th>Технологии</th>
+
+            <th width="140"></th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        @foreach(var item in Model)
+        {
+            <tr>
+
+                <td>
+
+                    @item.Title
+
+                </td>
+
+                <td>
+
+                    @item.Description
+
+                </td>
+
+                <td>
+
+                    @foreach(var tech in item.DevelopmentDirectionsCategories)
+                    {
+                        <span class="badge bg-primary me-1">
+
+                            @tech.Title
+
+                        </span>
+                    }
+
+                </td>
+
+                <td>
+
+                    <button class="btn btn-warning btn-sm"
+                            onclick="editDirection(@item.Id)">
+
+                        Редактировать
+
+                    </button>
+
+                    <button class="btn btn-danger btn-sm"
+                            onclick="deleteDirection(@item.Id)">
+
+                        Удалить
+
+                    </button>
+
+                </td>
+
+            </tr>
+        }
+
+        </tbody>
+
+    </table>
+
+</div>

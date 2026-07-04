@@ -1,0 +1,137 @@
+﻿@model trevelline_tech.ViewModels.Admin.DashboardViewModel
+
+<div class="dashboard">
+
+    <div class="dashboard-header">
+
+        <div>
+
+            <h1>Dashboard</h1>
+
+            <p>
+                Добро пожаловать в административную панель TravelLine Tech.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-cards">
+
+        <div class="stat-card">
+
+            <span>Команда</span>
+
+            <h2>@Model.TeamCount</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>Клиенты</span>
+
+            <h2>@Model.ClientCount</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>Вакансии</span>
+
+            <h2>@Model.VacancyCount</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span>Заявки</span>
+
+            <h2>@Model.ApplicationCount</h2>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-table">
+
+            <h3>Последние заявки</h3>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>Имя</th>
+
+                    <th>Направление</th>
+
+                    <th>Дата</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                @foreach(var item in Model.LastApplications)
+                {
+                    <tr>
+
+                        <td>@item.Name</td>
+
+                        <td>@item.Direction</td>
+
+                        <td>@item.CreatedAt.ToString("dd.MM.yyyy")</td>
+
+                    </tr>
+                }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="dashboard-table">
+
+            <h3>Последние вакансии</h3>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>Вакансия</th>
+
+                    <th>Город</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                @foreach(var item in Model.LastVacancies)
+                {
+                    <tr>
+
+                        <td>@item.Title</td>
+
+                        <td>@item.Location.Title</td>
+
+                    </tr>
+                }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,31 @@
+﻿@model trevelline_tech.Models.Herostat
+
+<form id="heroStatForm">
+
+    <input asp-for="Id" hidden />
+
+    <input asp-for="HeroId" hidden value="1" />
+
+    <div class="mb-3">
+
+        <label>Значение</label>
+
+        <input asp-for="Value" class="form-control"/>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label>Подпись</label>
+
+        <input asp-for="Label" class="form-control"/>
+
+    </div>
+
+    <button class="btn btn-primary">
+
+        Сохранить
+
+    </button>
+
+</form>

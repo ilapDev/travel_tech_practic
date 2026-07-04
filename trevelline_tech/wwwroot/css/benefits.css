@@ -1,0 +1,38 @@
+﻿.benefits {
+    padding: 120px 0;
+    background: #fafafa;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
+
+.benefit-card {
+    padding: 40px;
+    border-radius: 30px;
+    background: white;
+    transition: .3s;
+    box-shadow: 0 8px 24px rgba(0,0,0,.05);
+}
+
+    .benefit-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .benefit-card img {
+        width: 56px;
+        margin-bottom: 25px;
+    }
+
+    .benefit-card h3 {
+        font-size: 26px;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    .benefit-card p {
+        color: #666;
+        line-height: 1.7;
+    }

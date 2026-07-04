@@ -1,0 +1,468 @@
+﻿@{
+    ViewData["Title"] = "TravelLine Tech";
+}
+@model trevelline_tech.ViewModels.HomeViewModel
+
+<section class="hero">
+    <div class="container">
+
+        <!-- 1. ГЛАВНЫЙ ЗАГОЛОВОК -->
+        <h1 class="hero__title">
+            @Model.Hero.Title
+        </h1>
+
+        <!-- 2. ПОДЗАГОЛОВКИ (выводим всё из БД) -->
+        @if (Model.Hero.Herosubtitles != null && Model.Hero.Herosubtitles.Any())
+        {
+            <div class="hero-subtitles">
+                @foreach (var subtitle in Model.Hero.Herosubtitles)
+                {
+                    <p class="hero__subtitle">@subtitle.Text</p>
+                }
+            </div>
+        }
+
+        <!-- 3. СТАТИСТИКА (КАРТОЧКИ В РЯД) -->
+        @if (Model.HeroStats != null && Model.HeroStats.Any())
+        {
+            <section class="hero-stats">
+
+                <div class="container">
+
+                    <div class="hero-stats__grid">
+
+                        @foreach (var stat in Model.HeroStats)
+                        {
+                            <div class="hero-stat-card">
+
+                                <h2>
+                                    @stat.Value
+                                </h2>
+
+                                <p>
+                                    @stat.Label
+                                </p>
+
+                            </div>
+                        }
+
+                    </div>
+
+                </div>
+
+            </section>
+        }
+
+      
+    </div>
+</section>
+
+<section class="team" id="team">
+    <div class="container">
+        <!-- Заголовок -->
+        <div class="team-header">
+            <h2 class="section-title">
+                Любим и бережем свою команду
+            </h2>
+            <p class="section-subtitle">300+ человек, которые вдохновляют своими достижениями</p>
+        </div>
+
+        <!-- Бегущая дорожка -->
+        <div class="team-marquee">
+            <div class="team-marquee__track">
+                <!-- Первый проход -->
+                @foreach(var member in Model.TeamMembers)
+                {
+                    <div class="team-card">
+                        <div class="team-card__image">
+                            <img src="@member.PhotoUrl" alt="@member.FullName">
+                            <!-- Текст накладывается на фото -->
+                            <div class="team-card__info">
+                                <h3>@member.FullName</h3>
+                                <p>@member.Position</p>
+                            </div>
+                            <!-- Оверлей с соцсетями -->
+                            <div class="team-card__overlay">
+                                <div class="team-card__social">
+                                    @if(!string.IsNullOrEmpty(member.TelegramUrl))
+                                    {
+                                        <a href="@member.TelegramUrl" class="social-link" target="_blank">TG</a>
+                                    }
+                                    @if(!string.IsNullOrEmpty(member.LinkedinUrl))
+                                    {
+                                        <a href="@member.LinkedinUrl" class="social-link" target="_blank">IN</a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+
+                <!-- Второй проход (для бесконечной анимации) -->
+                @foreach(var member in Model.TeamMembers)
+                {
+                    <div class="team-card">
+                        <div class="team-card__image">
+                            <img src="@member.PhotoUrl" alt="@member.FullName">
+                            <!-- Текст накладывается на фото -->
+                            <div class="team-card__info">
+                                <h3>@member.FullName</h3>
+                                <p>@member.Position</p>
+                            </div>
+                            <!-- Оверлей с соцсетями -->
+                            <div class="team-card__overlay">
+                                <div class="team-card__social">
+                                    @if(!string.IsNullOrEmpty(member.TelegramUrl))
+                                    {
+                                        <a href="@member.TelegramUrl" class="social-link" target="_blank">TG</a>
+                                    }
+                                    @if(!string.IsNullOrEmpty(member.LinkedinUrl))
+                                    {
+                                        <a href="@member.LinkedinUrl" class="social-link" target="_blank">IN</a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="timeline">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Развиваем платформу
+        </h2>
+
+        <div class="timeline-list">
+
+            @foreach(var product in Model.ProductsTimeline)
+            {
+                <div class="timeline-item">
+
+                    <div class="timeline-year">
+                        @product.Year
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-type">
+                            @product.Type
+                        </span>
+
+                        <h3>
+                            @product.Name
+                        </h3>
+
+                        <p>
+                            @product.Description
+                        </p>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+<section class="clients">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Нам доверяют
+        </h2>
+
+    </div>
+
+    <div class="clients-track">
+
+        @foreach(var client in Model.Clients)
+        {
+            <div class="client-item">
+
+                <img src="@client.LogoUrl"
+                     alt="@client.Name">
+
+            </div>
+        }
+
+        @foreach(var client in Model.Clients)
+        {
+            <div class="client-item">
+
+                <img src="@client.LogoUrl"
+                     alt="@client.Name">
+
+            </div>
+        }
+
+    </div>
+
+</section>
+<section class="directions" id="directions">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Направления разработки
+        </h2>
+
+        <div class="directions-grid">
+
+            @foreach(var direction in Model.DevDirections)
+            {
+                <div class="direction-card">
+
+                    <h3>
+                        @direction.Title
+                    </h3>
+
+                    <p>
+                        @direction.Description
+                    </p>
+
+                    <div class="tech-list">
+
+                        @foreach(var tech in direction.DevelopmentDirectionsCategories)
+                        {
+                            <span class="tech-badge">
+                                @tech.Title
+                            </span>
+                        }
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+<section class="vacancies">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Ищем прямо сейчас
+        </h2>
+
+        <div class="vacancies-grid">
+
+            @foreach(var vacancy in Model.Vacancies)
+            {
+                <div class="vacancy-card">
+
+                    <h3>
+                        @vacancy.Title
+                    </h3>
+
+                    <p>
+                        @vacancy.Location.Title
+                    </p>
+
+                    <a href="@vacancy.VacancyUrl"
+                       target="_blank">
+                        Откликнуться
+                    </a>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="gallery">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Жизнь компании
+        </h2>
+
+        <div class="gallery-grid">
+
+            @foreach(var item in Model.CompanyMedia)
+            {
+                <div class="gallery-card">
+
+                    <img src="@item.Media"
+                         alt="@item.Description">
+
+                    <div class="gallery-caption">
+                        @item.Description
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+<section class="offices">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Работай как удобно
+        </h2>
+
+        <div class="offices-grid">
+
+            @foreach (var office in Model.Offices)
+            {
+                <div class="office-card">
+
+                    <img src="@office.PhotoUrl"
+                         alt="@office.City">
+
+                    <div class="office-content">
+
+                        <h3>@office.City</h3>
+
+                        <p>@office.Description</p>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+<section class="benefits">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Плюшки и всё такое
+        </h2>
+
+        <div class="benefits-grid">
+
+            @foreach (var benefit in Model.Benefits)
+            {
+                <div class="benefit-card">
+
+
+                    <h3>
+                        @benefit.Title
+                    </h3>
+
+                    <p>
+                        @benefit.Description
+                    </p>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+<section class="contact">
+
+    <div class="container">
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+
+                <h2>Напиши нам</h2>
+
+                <p>
+                    Есть вопросы или предложения?
+                    Будем рады пообщаться.
+                </p>
+
+            </div>
+
+            <form id="contactForm"
+                  enctype="multipart/form-data"
+                  method="post"
+                  class="contact-form">
+
+                <div class="contact-row">
+
+                    <input asp-for="ContactRequest.Name"
+                           class="contact-input"
+                           placeholder="Ваше имя" />
+
+                    <input asp-for="ContactRequest.Phone"
+                           class="contact-input"
+                           placeholder="+7 (999) 123-45-67" />
+
+                </div>
+
+                <div class="contact-row">
+
+                    <input asp-for="ContactRequest.Email"
+                           class="contact-input"
+                           placeholder="Email" />
+
+                    <select asp-for="ContactRequest.Direction"
+                            class="contact-input">
+
+                        <option value="">Выберите направление</option>
+
+                        <option>Backend</option>
+                        <option>Frontend</option>
+                        <option>Mobile</option>
+                        <option>QA</option>
+
+                    </select>
+
+                </div>
+
+                <textarea asp-for="ContactRequest.Message"
+                          class="contact-textarea"
+                          placeholder="Расскажите немного о себе..."></textarea>
+
+                <input asp-for="ContactRequest.ResumeUrl"
+                       hidden
+                       id="ResumeUrl" />
+
+                <label class="upload-btn">
+
+                     Прикрепить резюме
+
+                    <input type="file"
+                           id="resumeFile"
+                           accept=".pdf,.doc,.docx"
+                           hidden />
+
+                </label>
+
+                <span id="resumeName"></span>
+
+                <button type="submit"
+                        class="contact-submit">
+
+                    Отправить заявку
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>

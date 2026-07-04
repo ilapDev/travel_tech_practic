@@ -1,0 +1,64 @@
+﻿@model trevelline_tech.Models.Team
+
+<form id="teamForm">
+
+    <input type="hidden"
+           name="Id"
+           value="@Model.Id" />
+
+    <div class="form-group">
+
+        <label>ФИО</label>
+
+        <input name="FullName"
+               value="@Model.FullName">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Должность</label>
+
+        <input name="Position"
+               value="@Model.Position">
+
+    </div>
+
+    <input asp-for="@Model.PhotoUrl" hidden id="TeamPhoto" />
+
+    <img id="teamPreview"
+         src="@(string.IsNullOrEmpty(Model.PhotoUrl)
+            ? "/images/no-image.png"
+            : Model.PhotoUrl)"
+         class="gallery-preview" />
+
+    <input type="file"
+           id="teamImage"
+           accept="image/*"
+           class="form-control" />
+
+    <div class="form-group">
+
+        <label>Telegram</label>
+
+        <input name="TelegramUrl"
+               value="@Model.TelegramUrl">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>LinkedIn</label>
+
+        <input name="LinkedinUrl"
+               value="@Model.LinkedinUrl">
+
+    </div>
+
+    <button type="submit" class="save-btn">
+
+        Сохранить
+
+    </button>
+
+</form>

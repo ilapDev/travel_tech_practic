@@ -1,0 +1,42 @@
+﻿@model List<Office>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Офисы</h2>
+
+        <button class="btn btn-success"
+                onclick="createOffice()">
+            ➕ Добавить
+        </button>
+
+    </div>
+
+   <div class="offices-grid">
+    @foreach (var item in Model)
+    {
+        <div class="office-card">
+            <!-- Картинка теперь большая и главная -->
+            <div class="card-image-wrapper">
+                <img src="@item.PhotoUrl" alt="Офис @item.City" />
+            </div>
+            
+            <div class="card-content">
+                <h3>@item.City</h3>
+                <p class="card-desc">@item.Description</p>
+                
+                <div class="card-actions">
+                    <button class="btn btn-edit-card" onclick="editOffice(@item.Id)">
+                        Редактировать
+                    </button>
+                    <button class="btn btn-delete-card" onclick="deleteOffice(@item.Id)">
+                        Удалить
+                    </button>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+</div>

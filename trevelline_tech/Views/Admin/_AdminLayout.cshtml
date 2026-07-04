@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/index.css" asp-append-version="true" />
+</head>
+
+<body class="admin-body">
+    <div class="admin-wrapper">
+        <aside class="admin-sidebar">
+            <div class="logo">
+                <a asp-controller="Home"
+                   asp-action="Index"
+                   class="header__logo">
+                </a>
+            </div>
+            <nav>
+                <a 
+                   class="menu-item active"
+                   data-section="Dashboard">
+                   Dashboard
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="Hero">
+                   Hero
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="Team">
+                   Команда
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="Clients">
+                   Клиенты
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="Vacancies">
+                   Вакансии
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="Directions">
+                   Направления
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="timeline">
+                   Таймлайн
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="Gallery">
+                   Галерея
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="offices">
+                   Офисы
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="benefits">
+                   Плюшки
+                </a>
+                <a 
+                   class="menu-item"
+                   data-section="applications">
+                   Заявки
+                </a>
+            </nav>
+            <div class="sidebar-bottom">
+                <a asp-controller="Account"
+                   asp-action="Logout">
+                   Выйти
+                </a>
+            </div>
+        </aside>
+
+        <main class="admin-content">
+            <header class="admin-topbar">
+                <h3>
+                    Добро пожаловать,
+                    @User.Identity?.Name
+                </h3>
+            </header>
+            <div id="adminContent">
+                @RenderBody()
+            </div>
+        </main>
+
+        <div id="modalOverlay" class="modal-overlay">
+            <div class="modal-window">
+                <div class="modal-header">
+                    <h2 id="modalTitle"></h2>
+                    <button id="closeModal">×</button>
+                </div>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/admin.js"></script>
+    @await RenderSectionAsync("Scripts", false)
+</body>
+</html>

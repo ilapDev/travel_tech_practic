@@ -1,0 +1,85 @@
+﻿@model List<trevelline_tech.Models.Vacancy>
+
+<div class="admin-section">
+
+    <div class="section-header">
+
+        <h2>Вакансии</h2>
+
+        <button class="btn btn-success"
+                onclick="createVacancy()">
+
+            Добавить
+
+        </button>
+
+    </div>
+
+    <table class="table table-hover">
+
+        <thead>
+
+        <tr>
+
+            <th>Название</th>
+
+            <th>Город</th>
+
+            <th>Активна</th>
+
+            <th width="150"></th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        @foreach(var item in Model)
+        {
+            <tr>
+
+                <td>
+
+                    @item.Title
+
+                </td>
+
+                <td>
+
+                    @item.Location.Title
+
+                </td>
+
+                <td>
+
+                    @(item.IsActive == true ? "Да" : "Нет")
+
+                </td>
+
+                <td>
+
+                    <button class="btn btn-warning btn-sm"
+                            onclick="editVacancy(@item.Id)">
+
+                        Редактировать
+
+                    </button>
+
+                    <button class="btn btn-danger btn-sm"
+                            onclick="deleteVacancy(@item.Id)">
+
+                        Удалить
+
+                    </button>
+
+                </td>
+
+            </tr>
+        }
+
+        </tbody>
+
+    </table>
+
+</div>

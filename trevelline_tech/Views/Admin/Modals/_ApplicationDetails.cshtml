@@ -1,0 +1,46 @@
+﻿@model trevelline_tech.Models.Contactsrequest
+
+<div class="application-details">
+
+    <div class="mb-3">
+        <label><b>Имя</b></label>
+        <input class="form-control" value="@Model.Name" readonly />
+    </div>
+
+    <div class="mb-3">
+        <label><b>Телефон</b></label>
+        <input class="form-control" value="@Model.Phone" readonly />
+    </div>
+
+    <div class="mb-3">
+        <label><b>Email</b></label>
+        <input class="form-control" value="@Model.Email" readonly />
+    </div>
+
+    <div class="mb-3">
+        <label><b>Направление</b></label>
+        <input class="form-control" value="@Model.Direction" readonly />
+    </div>
+
+    <div class="mb-3">
+        <label><b>Сообщение</b></label>
+
+        <textarea class="form-control"
+                  rows="6"
+                  readonly>@Model.Message</textarea>
+
+    </div>
+
+    <div class="mb-4">
+
+        <a href="@Model.ResumeUrl"
+           target="_blank"
+           class="btn btn-success">
+
+            📄 Открыть резюме
+
+        </a>
+
+    </div>
+
+</div>

@@ -1,0 +1,50 @@
+﻿@model trevelline_tech.ViewModels.Admin.GalleryViewModel
+
+<form id="galleryForm"
+      enctype="multipart/form-data">
+
+    <input asp-for="Gallery.Id" hidden />
+
+    <input asp-for="Gallery.Media" hidden id="MediaPath" />
+
+    <div class="mb-4">
+
+        <img id="galleryPreview"
+             src="@(string.IsNullOrEmpty(Model.Gallery.Media) ? "/images/no-image.png" : Model.Gallery.Media)"
+             class="gallery-preview" />
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">
+
+            Изображение
+
+        </label>
+
+        <input type="file"
+               id="galleryImage"
+               name="image"
+               class="form-control"
+               accept="image/*" />
+
+    </div>
+
+    <div class="mb-4">
+
+        <label>Описание</label>
+
+        <textarea asp-for="Gallery.Description"
+                  rows="4"
+                  class="form-control"></textarea>
+
+    </div>
+
+    <button class="btn btn-success w-100">
+
+        💾 Сохранить
+
+    </button>
+
+</form>

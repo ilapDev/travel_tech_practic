@@ -1,0 +1,71 @@
+﻿/* HERO - ТВОЙ ФОН БЕЗ ИЗМЕНЕНИЙ */
+.hero {
+    padding-bottom: 120px;
+    background-color: rgba(57, 94, 224, 0.8);
+}
+
+/* ГЛАВНЫЙ ЗАГОЛОВОК - ТВОИ РАЗМЕРЫ */
+.hero__title {
+    max-width: 900px;
+    font-size: 64px;
+    line-height: 77px;
+    font-weight: 500;
+    color: white;
+    margin: 0 0 20px 0;
+}
+
+/* ПОДЗАГОЛОВКИ - ТВОЙ СТИЛЬ */
+.hero-subtitles {
+    margin-bottom: 40px; /* Отступ между текстом и карточками */
+}
+
+.hero__subtitle {
+    font-size: 38px;
+    color: rgb(206, 211, 216);
+    font-weight: 600;
+    margin: 10px 0;
+    line-height: 1.3;
+}
+
+.hero-stats {
+    padding-bottom: 100px;
+}
+
+.hero-stats__grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 24px;
+}
+
+.hero-stat-card {
+    background: #f8fafc;
+    border-radius: 32px;
+    padding: 36px;
+}
+
+    .hero-stat-card h2 {
+        font-size: 56px;
+        font-weight: 800;
+        color: #111827;
+    }
+
+    .hero-stat-card p {
+        margin-top: 10px;
+        color: #6b7280;
+        font-size: 18px;
+    }
+
+@media (max-width: 768px) {
+    .hero__title {
+        font-size: 42px;
+        line-height: 1.1;
+    }
+
+    .hero__subtitle {
+        font-size: 22px;
+    }
+
+    .stats__value {
+        font-size: 42px;
+    }
+}

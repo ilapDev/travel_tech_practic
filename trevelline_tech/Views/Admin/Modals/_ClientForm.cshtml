@@ -1,0 +1,44 @@
+﻿@model trevelline_tech.ViewModels.Admin.ClientViewModel
+
+<form id="clientForm"
+      enctype="multipart/form-data">
+
+    <input asp-for="Client.Id" hidden />
+
+    <div class="mb-3">
+
+        <label>Название клиента</label>
+
+        <input asp-for="Client.Name"
+               class="form-control"/>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label>Логотип</label>
+
+        <input asp-for="Client.LogoUrl"
+               hidden
+               id="ClientLogo" />
+
+        <img id="clientPreview"
+             src="@(string.IsNullOrEmpty(Model.Client.LogoUrl)
+                    ? "/images/no-image.png"
+                    : Model.Client.LogoUrl)"
+             class="gallery-preview" />
+
+        <input type="file"
+               id="clientImage"
+               class="form-control"
+               accept="image/*" />
+
+    </div>
+
+    <button class="btn btn-primary w-100">
+
+        Сохранить
+
+    </button>
+
+</form>

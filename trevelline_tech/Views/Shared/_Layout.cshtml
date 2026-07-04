@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - TravelLine Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/index.css">
+   
+
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a asp-controller="Home"
+               asp-action="Index"
+               class="header__logo">
+            </a>
+
+            <nav class="header__nav">
+                <a href="#travelProduct">О TravelLine</a>
+                <a href="#tools"> Наши инструменты</a>
+                <a href="#team">Команда</a>
+                <a href="#directions">Направления</a>
+            </nav>
+
+            <a href="#vacancies" class="header__button">
+                Вакансии
+            </a>
+            <a asp-controller="Account" asp-action="Login" class="login-link">
+                Войти
+            </a>
+            
+        </div>
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div>
+                    <h2 class="footer__title">
+                        TravelLine Tech
+                    </h2>
+
+                    <p class="footer__text">
+                        Создаем технологии для индустрии гостеприимства
+                    </p>
+
+                </div>
+
+                <div class="footer__links">
+
+                    <a href="#">Telegram</a>
+
+                    <a href="#">VK</a>
+
+                    <a href="#">YouTube</a>
+
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+
+                © 2026 TravelLine Tech
+
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

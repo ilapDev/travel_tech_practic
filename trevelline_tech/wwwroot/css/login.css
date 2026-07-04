@@ -1,0 +1,207 @@
+﻿
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f6fb;
+}
+
+.admin-logo {
+    padding: 35px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+    .admin-logo h2 {
+        color: white;
+        margin: 0;
+        font-size: 24px;
+    }
+
+    .admin-logo span {
+        color: #94a3b8;
+        font-size: 13px;
+    }
+
+.admin-menu {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+
+.admin-main {
+    flex: 1;
+    padding: 45px;
+}
+
+.dashboard-header {
+    margin-bottom: 35px;
+}
+
+    .dashboard-header h1 {
+        font-size: 34px;
+        margin-bottom: 8px;
+    }
+
+    .dashboard-header p {
+        color: #666;
+    }
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.dashboard {
+    max-width: 1200px;
+}
+
+.dashboard-header {
+    margin-bottom: 40px;
+}
+
+    .dashboard-header h1 {
+        font-size: 38px;
+        margin-bottom: 12px;
+        color: #1f2937;
+    }
+
+    .dashboard-header p {
+        font-size: 17px;
+        color: #6b7280;
+        max-width: 750px;
+        line-height: 1.8;
+    }
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.06);
+    border: 1px solid #eef2f7;
+}
+
+    .dashboard-card h3 {
+        margin-bottom: 15px;
+        color: #1f2937;
+    }
+
+    .dashboard-card p {
+        color: #6b7280;
+        line-height: 1.7;
+    }
+
+.dashboard-info {
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.06);
+}
+
+    .dashboard-info h2 {
+        margin-bottom: 25px;
+    }
+
+    .dashboard-info ul {
+        margin: 0;
+        padding-left: 20px;
+    }
+
+    .dashboard-info li {
+        margin-bottom: 12px;
+        color: #4b5563;
+    }
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fb;
+}
+
+.login-card {
+    width: 430px;
+    background: white;
+    padding: 50px;
+    border-radius: 28px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.08);
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+    .login-logo h1 {
+        font-size: 38px;
+        font-weight: 800;
+        color: #0f172a;
+    }
+
+    .login-logo p {
+        color: #64748b;
+        margin-top: 8px;
+    }
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+    }
+
+.form-control {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dbe2ea;
+    border-radius: 14px;
+    font-size: 16px;
+}
+
+    .form-control:focus {
+        outline: none;
+        border-color: #2563eb;
+    }
+
+.login-button {
+    width: 100%;
+    margin-top: 15px;
+    border: none;
+    border-radius: 16px;
+    background: #2563eb;
+    color: white;
+    font-size: 18px;
+    padding: 16px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+    .login-button:hover {
+        background: #1d4ed8;
+    }
+
+.login-link {
+    padding: 12px 24px;
+    border-radius: 16px;
+    background: rgb(80, 123, 206);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .25s;
+    box-sizing: border-box;
+}
+
+    .login-link:hover {
+        background: #1d4ed8;
+    }

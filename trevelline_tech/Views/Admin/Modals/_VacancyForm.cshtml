@@ -1,0 +1,66 @@
+﻿
+@model trevelline_tech.ViewModels.VacancyViewModel
+
+<form id="vacancyForm">
+
+    <input asp-for="Vacancy.Id" hidden />
+
+    <div class="mb-3">
+
+        <input asp-for="Vacancy.Id" hidden />
+
+<input asp-for="Vacancy.Title"
+       class="form-control"/>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Город</label>
+
+      <select asp-for="Vacancy.LocationId"
+        class="form-select">
+
+@foreach(var item in Model.Locations)
+{
+    <option value="@item.Id">
+
+        @item.Title
+
+    </option>
+}
+
+</select>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Ссылка HH.ru</label>
+
+        <input         asp-for="Vacancy.VacancyUrl"
+
+               class="form-control"/>
+
+    </div>
+
+    <div class="form-check mb-4">
+
+        <input asp-for="Vacancy.IsActive"
+               class="form-check-input"/>
+
+        <label class="form-check-label">
+
+            Показывать вакансию
+
+        </label>
+
+    </div>
+
+    <button class="btn btn-primary w-100">
+
+        Сохранить
+
+    </button>
+
+</form>
